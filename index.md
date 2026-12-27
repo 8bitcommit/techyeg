@@ -7,18 +7,18 @@ header:
   overlay_filter: "0.5"
   overlay_image: /assets/images/tech-bg.jpg
   actions:
-    - label: "Book a Tech Visit"
+    - label: "Book a Consult"
       url: "/contact/"
-excerpt: Practical IT support and smart tech solutions for homes and businesses in Edmonton. #"Your local tech handyman — fixing computers, networks, and gadgets across Edmonton."
+excerpt: "Technical project management, systems design, and remote consulting for homes and small businesses in Edmonton."
 feature_row:
   - image_path: /assets/images/services.png
     alt: "Services"
     title: "Services"
     url: "/services/"
-    excerpt: “Computer repair, secure networks, smart home automation, and more.” #"Computer repair, Wi-Fi setup, smart home, data recovery, and more."
+    excerpt: "Project management, network design, security hardening, and smart home architecture."
   - image_path: /assets/images/about.png
     alt: "About"
     title: "About Us"
     url: "/about/"
-    excerpt: “Local, affordable, and here to help.” #"Local, affordable, and friendly tech help."
+    excerpt: "PMP-backed execution and practical, vendor-neutral expertise in Edmonton."
 ---
