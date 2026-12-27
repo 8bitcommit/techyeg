@@ -3,8 +3,8 @@ layout: single
 title: "About Us"
 permalink: /about/
 ---
-<!--We’re TechYEG — Edmonton’s local tech handyman service. Think of us as your neighborhood Tech Squad without the big box store pricing.-->
-Your on-call tech support for computers, networks, and smart devices—delivered locally in Edmonton.
+
+Technical project management, systems design, and remote consulting for homeowners and small businesses—delivered locally in Edmonton. We bridge the gap between complex technology and practical execution, keeping your projects on track and your digital environments secure.
 
 <style>
   .services-grid {
@@ -31,23 +31,23 @@ Your on-call tech support for computers, networks, and smart devices—delivered
 <div class="services-grid">
 
   <div class="service-card">
-    <img src="{{ '/assets/images/Tv-mount.jpg' | relative_url }}" alt="TV Mount">
-    <p><strong>TV & Smarthome</strong><br>Seamless setup of smart TVs, security, and home automation.</p>
+    <img src="{{ '/assets/images/Tv-mount.jpg' | relative_url }}" alt="Project Management & Oversight">
+    <p><strong>Project Management</strong><br>Scoping, vendor/contractor coordination, and PMP-backed delivery for tech upgrades.</p>
   </div>
 
   <div class="service-card">
-    <img src="{{ '/assets/images/Network.jpg' | relative_url }}" alt="Network Setup">
-    <p><strong>Wi-Fi & Networking</strong><br>Reliable connections for your home or office — no dead zones.</p>
+    <img src="{{ '/assets/images/Network.jpg' | relative_url }}" alt="Systems & Networking">
+    <p><strong>Systems & Networking</strong><br>Network design, Wi-Fi optimization, and resilient backup strategies.</p>
   </div>
 
   <div class="service-card">
-    <img src="{{ '/assets/images/Speakers.jpg' | relative_url }}" alt="Home Theatre Setup">
-    <p><strong>Audio Visual</strong><br>Custom home theatre integration.</p>
+    <img src="{{ '/assets/images/Speakers.jpg' | relative_url }}" alt="Smart Home & AV Architecture">
+    <p><strong>Smart Home & AV</strong><br>Vendor-neutral planning and architecture for audio, video, and automation.</p>
   </div>
   
   <div class="service-card">
-    <img src="{{ '/assets/images/secure.jpg' | relative_url }}" alt="security">
-    <p><strong>Network Security Cameras</strong><br>Professional installation for reliable 24/7 coverage.</p>
+    <img src="{{ '/assets/images/secure.jpg' | relative_url }}" alt="Security & Remote Support">
+    <p><strong>Security & Support</strong><br>Privacy hardening, malware recovery, and remote OS troubleshooting.</p>
   </div>
 
 </div>
