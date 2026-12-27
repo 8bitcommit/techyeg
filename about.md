@@ -32,7 +32,7 @@ Technical project management, systems design, and remote consulting for homeowne
 
   <div class="service-card">
     <img src="{{ '/assets/images/Tv-mount.jpg' | relative_url }}" alt="Project Management & Oversight">
-    <p><strong>Project Management</strong><br>Scoping, vendor/contractor coordination, and PMP-backed delivery for tech upgrades.</p>
+    <p><strong>Project Management</strong><br>Scoping, contractor coordination, and PMP-backed delivery for tech upgrades.</p>
   </div>
 
   <div class="service-card">
